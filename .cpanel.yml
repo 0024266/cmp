@@ -1,0 +1,26 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/miamhbxw/cmprofe.com/wp-content/uploads/2026/10/
+    - /bin/mkdir -p ${DEPLOYPATH}
+    - /bin/mkdir -p ${DEPLOYPATH}src/assets/images
+    - /bin/chmod 0755 ${DEPLOYPATH}
+    - /bin/chmod 0755 ${DEPLOYPATH}src
+    - /bin/chmod 0755 ${DEPLOYPATH}src/assets
+    - /bin/chmod 0755 ${DEPLOYPATH}src/assets/images
+    - /bin/cp index.html ${DEPLOYPATH}index.html
+    - /bin/cp wholesalelist.html ${DEPLOYPATH}wholesalelist.html
+    - /bin/cp src/assets/images/hero_wholesale_tech_1795889809954.jpg ${DEPLOYPATH}src/assets/images/hero_wholesale_tech_1795889809954.jpg
+    - /bin/cp src/assets/images/cat_laptops_showcase_1795889810874.jpg ${DEPLOYPATH}src/assets/images/cat_laptops_showcase_1795889810874.jpg
+    - /bin/cp src/assets/images/cat_consoles_showcase_1795889811926.jpg ${DEPLOYPATH}src/assets/images/cat_consoles_showcase_1795889811926.jpg
+    - /bin/cp src/assets/images/cat_iphone_showcase_1795889813016.jpg ${DEPLOYPATH}src/assets/images/cat_iphone_showcase_1795889813016.jpg
+    - /bin/cp src/assets/images/cat_apple_ecosystem_1795889812655.jpg ${DEPLOYPATH}src/assets/images/cat_apple_ecosystem_1795889812655.jpg
+    - /bin/cp src/assets/images/cat_audio_speakers_1795889814912.jpg ${DEPLOYPATH}src/assets/images/cat_audio_speakers_1795889814912.jpg
+    - /bin/chmod 0644 ${DEPLOYPATH}index.html
+    - /bin/chmod 0644 ${DEPLOYPATH}wholesalelist.html
+    - /bin/chmod 0644 ${DEPLOYPATH}src/assets/images/hero_wholesale_tech_1795889809954.jpg
+    - /bin/chmod 0644 ${DEPLOYPATH}src/assets/images/cat_laptops_showcase_1795889810874.jpg
+    - /bin/chmod 0644 ${DEPLOYPATH}src/assets/images/cat_consoles_showcase_1795889811926.jpg
+    - /bin/chmod 0644 ${DEPLOYPATH}src/assets/images/cat_iphone_showcase_1795889813016.jpg
+    - /bin/chmod 0644 ${DEPLOYPATH}src/assets/images/cat_apple_ecosystem_1795889812655.jpg
+    - /bin/chmod 0644 ${DEPLOYPATH}src/assets/images/cat_audio_speakers_1795889814912.jpg
