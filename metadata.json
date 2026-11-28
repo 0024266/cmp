@@ -1,0 +1,6 @@
+{
+  "name": "CM Professional Corp. - Distribuidor Mayorista",
+  "description": "Distribuidor mayorista de tecnología en Miami desde 2004: Laptops nuevas y refurbished (HP, MSI, Dell, Lenovo, Alienware, Asus, Apple), Consolas PlayStation/Nintendo/Xbox, iPhone nuevos y usados, Apple (MacBook, iPads, AirPods) y Audio JBL y Bose. MOQ USD 7,000.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
